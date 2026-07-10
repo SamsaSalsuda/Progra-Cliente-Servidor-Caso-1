@@ -1,4 +1,4 @@
-# TechService S.A. — Consulta de Equipos
+# TechService S.A. Consulta de Equipos
 
 Aplicación de escritorio en Java para consultar el inventario de equipos tecnológicos de **TechService S.A.** a partir de su código, conectada a una base de datos **MariaDB**.
 
@@ -86,7 +86,3 @@ Caso1_DierickPena/
 ├── build.xml                     Script de build (Ant)
 └── manifest.mf
 ```
-
-## Autor
-
-Dierick Peña — Programación Cliente-Servidor.
